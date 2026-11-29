@@ -18,4 +18,8 @@ if(pesertaLomba.includes(namaDicari)){
     let indeks = pesertaLomba.indexOf(namaDicari);
     let nomorUurt = indeks + 1;
     console.log("Status terdaftar")
+}  else {
+
+    console.log("Status: Siswa belum terdaftar");
+
 }
