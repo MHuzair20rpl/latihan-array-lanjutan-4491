@@ -1,3 +1,4 @@
+
 const pesertaLomba = [
     "Alya",
     "Bintang",
@@ -10,16 +11,16 @@ const namaDicari = "Citra";
 
 console.log("=== PENCARIAN PESERTA LOMBA ===");
 
-pesertaLomba.includes("Citra");
-console.log(namaDicari)
+console.log("Nama yang dicari:", namaDicari);
 
-
-if(pesertaLomba.includes(namaDicari)){
+if (pesertaLomba.includes(namaDicari)) {
     let indeks = pesertaLomba.indexOf(namaDicari);
-    let nomorUurt = indeks + 1;
-    console.log("Status terdaftar")
-}  else {
+    let nomorUrut = indeks + 1;
 
+    console.log("Status: Peserta terdaftar");
+    console.log("Indeks:", indeks);
+    console.log("Nomor urut:", nomorUrut);
+
+} else {
     console.log("Status: Siswa belum terdaftar");
-
 }
