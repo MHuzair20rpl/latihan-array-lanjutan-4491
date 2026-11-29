@@ -40,3 +40,35 @@ Program ini menunjukkan cara menggunakan Array dalam JavaScript untuk mengelola 
 
 # 02
 # deskripsi
+
+## Deskripsi
+Program ini digunakan untuk mengelola daftar buku pemrograman pada perpustakaan jurusan RPL. Program memanfaatkan method JavaScript `indexOf()` dan `splice()` untuk mencari, mengganti, menambahkan, serta menghapus data buku.
+
+## Data Awal
+Daftar buku sebelum perubahan:
+
+1. HTML Dasar
+2. CSS Dasar
+3. JavaScript Dasar
+4. PHP Dasar
+
+## Fitur Program
+1. Menampilkan seluruh daftar buku sebelum perubahan.
+2. Mencari indeks buku "CSS Dasar" menggunakan `indexOf()`.
+3. Mengganti "CSS Dasar" menjadi "CSS Modern" menggunakan `splice()`.
+4. Menambahkan "Git Dasar" setelah "JavaScript Dasar" menggunakan `splice()`.
+5. Menghapus "PHP Dasar" menggunakan `splice()`.
+6. Menampilkan daftar buku setelah perubahan.
+7. Menampilkan jumlah buku yang tersisa.
+
+
+## Cara Menjalankan
+1. Buka file JavaScript menggunakan Visual Studio Code atau editor lainnya.
+2. Pastikan Node.js sudah terpasang.
+3. Buka terminal pada folder tempat file disimpan.
+4. Jalankan perintah berikut:
+
+
+
+## Kesimpulan
+Program ini dapat mengelola daftar buku pemrograman dengan menggunakan `indexOf()` untuk menemukan posisi buku dan `splice()` untuk melakukan perubahan data. Program juga memastikan indeks ditemukan sebelum melakukan perubahan agar tidak terjadi kesalahan dalam pengelolaan array.
