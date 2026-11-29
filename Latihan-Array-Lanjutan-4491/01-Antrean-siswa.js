@@ -18,4 +18,5 @@ antreanSiswa.pop();
 console.log(antreanSiswa);
 
 //menampilkan jumlah antrean siswa//
+console.log(antreanSiswa);
 console.log(antreanSiswa.length);
